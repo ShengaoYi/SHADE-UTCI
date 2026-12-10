@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "SHADE-UTCI: Shadow-Hybrid Attention-Decoupled Emulator for the Universal Thermal Climate Index"
+version: 1.0.0
+license: GPL-3.0-or-later
+authors:
+  - family-names: Yi
+    given-names: Shengao
+  - family-names: Zhao
+    given-names: Tianhong
+  - family-names: Santi
+    given-names: Paolo
+  - family-names: Li
+    given-names: Xiaojiang
+  - family-names: Ratti
+    given-names: Carlo
+preferred-citation:
+  type: article
+  title: "A physics-hybrid emulator brings street-scale heat stress modeling to urban design"
+  authors:
+    - family-names: Yi
+      given-names: Shengao
+    - family-names: Zhao
+      given-names: Tianhong
+    - family-names: Santi
+      given-names: Paolo
+    - family-names: Li
+      given-names: Xiaojiang
+    - family-names: Ratti
+      given-names: Carlo
+  status: submitted
